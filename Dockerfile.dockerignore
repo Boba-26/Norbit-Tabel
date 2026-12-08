@@ -1,0 +1,9 @@
+.git
+artifacts/
+.github/
+**/bin
+**/obj
+**/node_modules
+**/wwwroot
+**/*.db*
+**/build-check
