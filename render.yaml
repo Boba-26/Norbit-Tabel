@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: norbit-tabel-review
+    name: tabel
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
